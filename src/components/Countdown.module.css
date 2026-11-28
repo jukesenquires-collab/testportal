@@ -1,0 +1,13 @@
+.panel { background: linear-gradient(125deg, #123f50, #147d66); color: #fff; text-align: center; padding: 30px 22px; margin: 0 0 30px; border-radius: 16px; box-shadow: 0 12px 26px rgba(18, 63, 80, .18); }
+.panel h2 { font-size: 2.2rem; margin: 0 0 10px; font-weight: 720; letter-spacing: -.025em; }
+.panel p { margin: 0; font-size: 1.2rem; }
+.cd { display: flex; gap: 12px; flex-wrap: nowrap; justify-content: center; margin-top: 16px; }
+.cd > div { border: 1px solid rgba(255, 255, 255, .35); background: rgba(255, 255, 255, .1); border-radius: 10px; color: #fff; min-width: 88px; padding: 12px 4px 10px; text-align: center; flex: 0 1 96px; }
+.cd b { display: block; font-size: 2.3rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.cd span { font-size: .9rem; }
+@media (max-width: 760px) {
+  .panel h2 { font-size: 1.7rem; }
+  .cd { gap: 6px; }
+  .cd > div { min-width: 0; flex: 1; }
+  .cd b { font-size: 1.7rem; }
+}

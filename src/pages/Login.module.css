@@ -1,0 +1,6 @@
+.dm { background: #313338; color: #dbdee1; border-radius: 8px; padding: 16px; max-width: 520px; font-family: Inter, Arial, sans-serif; font-size: 15px; margin: 14px 0; }
+.bot { font-weight: 700; color: #fff; }
+.tagbot { background: #5865f2; color: #fff; font-size: 11px; padding: 1px 5px; border-radius: 3px; margin-left: 6px; }
+.emb { border-left: 4px solid #2456a6; background: #2b2d31; padding: 10px 12px; margin: 8px 0 12px; border-radius: 4px; }
+.dbtn { background: #248046; color: #fff; border: 0; padding: 8px 14px; border-radius: 4px; font: inherit; font-weight: 600; cursor: pointer; margin: 0 8px 6px 0; }
+.no { background: #da373c; }

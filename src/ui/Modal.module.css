@@ -1,0 +1,5 @@
+.overlay { position: fixed; inset: 0; background: rgba(12, 31, 43, .64); display: flex; align-items: flex-start; justify-content: center; padding: 6vh 16px; overflow-y: auto; z-index: 50; backdrop-filter: blur(3px); }
+.dialog { background: #fff; width: 100%; max-width: 560px; padding: 24px 26px 28px; border: 1px solid var(--line); border-top: 5px solid var(--green); border-radius: 14px; box-shadow: 0 24px 70px rgba(8, 29, 42, .25); outline: none; }
+.head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+.head h2 { margin: 0; font-size: 1.5rem; }
+.x { background: transparent; border: 0; font-size: 1.8rem; line-height: 1; cursor: pointer; color: var(--ink); }

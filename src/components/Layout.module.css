@@ -1,0 +1,27 @@
+.head { background: linear-gradient(115deg, #102637, #173e50); color: #fff; }
+.in { max-width: 1120px; margin: 0 auto; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
+.top { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 15px 0; }
+.brand { display: flex; align-items: center; gap: 12px; color: #fff !important; text-decoration: none; margin-right: auto; }
+.brand img { display: block; border-radius: 10px; box-shadow: 0 3px 12px rgba(0, 0, 0, .22); }
+.title { font-size: 1.5rem; font-weight: 700; line-height: 1.1; }
+.acct { font-size: .9rem; color: #fff; }
+.acct a { color: #fff; }
+.bar { background: #173c4d; border-bottom: 1px solid rgba(255, 255, 255, .12); }
+.nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 7px 0; }
+.nav a { color: #d8e6eb; text-decoration: none; font-weight: 650; font-size: .95rem; padding: 9px 14px; border-radius: 8px; transition: background .18s ease, color .18s ease; }
+.nav a:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.nav a[aria-current=page] { background: rgba(255, 255, 255, .14); color: #fff; }
+.phase { background: #edf4f5; border-bottom: 1px solid #dce7ea; padding: 10px 0; font-size: .88rem; color: #435b69; }
+.phaseTag { display: inline-block; background: #d4eee7; color: #12634f; border-radius: 999px; margin-right: 10px; text-transform: uppercase; letter-spacing: .04em; font-size: .7rem; padding: 4px 10px; font-weight: 750; }
+.main { flex: 1; background: #f7fafb; }
+.foot { background: #102637; color: #d3e1e7; border-top: 4px solid var(--green); padding: 28px 0 34px; font-size: .9rem; }
+.foot p { margin: 0 0 10px; }
+.foot a { color: #91d2c2; margin-right: 14px; }
+.linkBtn { background: none; border: 0; padding: 0; font: inherit; color: #91d2c2; text-decoration: underline; cursor: pointer; margin-right: 14px; }
+@media (max-width: 760px) {
+  .in { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+  .top { gap: 10px; padding: 12px 0; }
+  .title { font-size: 1.3rem; }
+  .nav { gap: 3px; }
+  .nav a { padding: 8px 10px; font-size: .88rem; }
+}
